@@ -1,0 +1,25 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "pharmgkb-pharmacogenomics-database-tsv",
+  "description": "PharmGKB Clinical Annotations with Chemical Structures. Links genetic variants to drug responses.",
+  "keywords": ["pharmacogenomics", "toxicology", "drug response", "variants", "genetics"],
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "dateCreated": "2026-01-29",
+  "version": "1.0.0",
+  "creator": {"@type": "Organization", "name": "BioBricks.ai"},
+  "distribution": [{
+    "@type": "dcat:Distribution",
+    "name": "data.parquet",
+    "contentUrl": "brick/data.parquet",
+    "encodingFormat": "application/x-parquet"
+  }],
+  "measurementTechnique": "Curated literature review and clinical guidelines",
+  "variableMeasured": ["Drug Response", "Genotype", "Phenotype"]
+}

@@ -1,0 +1,51 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string of the associated chemical",
+      "dataType": "string"
+    },
+    {
+      "name": "chemical_id",
+      "@type": "schema:identifier",
+      "description": "PharmGKB Accession ID for the chemical",
+      "dataType": "string"
+    },
+    {
+      "name": "Clinical Annotation ID",
+      "@type": "schema:identifier",
+      "description": "PharmGKB Clinical Annotation ID",
+      "dataType": "string"
+    },
+    {
+      "name": "Level of Evidence",
+      "@type": "schema:Text",
+      "description": "Level of evidence for the annotation (e.g., 1A, 2B)",
+      "dataType": "string"
+    },
+    {
+      "name": "Score",
+      "@type": "schema:Float",
+      "description": "Score assigned to the annotation",
+      "dataType": "float"
+    },
+    {
+      "name": "Phenotype(s)",
+      "@type": "obo:HP_0000118",
+      "description": "Phenotypes associated with the variant-drug pair",
+      "dataType": "string"
+    },
+    {
+      "name": "Gene",
+      "@type": "obo:SO_0000704",
+      "description": "Gene symbol",
+      "dataType": "string"
+    }
+  ]
+}

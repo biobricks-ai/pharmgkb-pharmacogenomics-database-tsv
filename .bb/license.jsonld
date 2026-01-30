@@ -1,0 +1,6 @@
+{
+  "@context": {"@vocab": "https://schema.org/"},
+  "@type": "CreativeWork",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "usageInfo": "PharmGKB data is licensed under CC BY-SA 4.0. Please attribute PharmGKB."
+}

@@ -1,0 +1,50 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: ca096ae2e801e2af7ffca9631c8c87ef
+      size: 921
+    outs:
+    - path: download/chemicals.zip
+      hash: md5
+      md5: f6b5e2aee98e8a8c2b7a26b2fee3784c
+      size: 792979
+    - path: download/clinicalAnnotations.zip
+      hash: md5
+      md5: 24253b5f3d0317df906475072ed2c983
+      size: 1231768
+    - path: download/genes.zip
+      hash: md5
+      md5: 4101f9987d23e8ad540a258076a4a451
+      size: 2905541
+    - path: download/relationships.zip
+      hash: md5
+      md5: d5e9da11de61a76b0a5b8bc06a633581
+      size: 2374439
+    - path: download/variants.zip
+      hash: md5
+      md5: b0fc75111527bca1dc01a9ab59484a01
+      size: 889452
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/chemicals.zip
+      hash: md5
+      md5: f6b5e2aee98e8a8c2b7a26b2fee3784c
+      size: 792979
+    - path: download/clinicalAnnotations.zip
+      hash: md5
+      md5: 24253b5f3d0317df906475072ed2c983
+      size: 1231768
+    - path: stages/02_build.py
+      hash: md5
+      md5: 90efe025d3bf97a6169abcbe2cef2489
+      size: 5114
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: a83da3a7da19ee7f811c55f36139c5d6
+      size: 229340

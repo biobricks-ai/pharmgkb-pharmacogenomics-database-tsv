@@ -1,0 +1,10 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "PharmGKB Downloads",
+  "url": "https://www.pharmgkb.org/downloads",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "PharmGKB",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "citation": "Whirl-Carrillo, M., et al. (2021). Pharmacogenomics Knowledge for Personalized Medicine. Clinical Pharmacology & Therapeutics, 110(4), 563-572."
+}
